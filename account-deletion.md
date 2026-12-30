@@ -1,90 +1,50 @@
-# Account Deletion Policy
+# Rentmo – Account Deletion Policy
 
-**Last Updated:** January 2025
+**Version:** 2026-12
+**Last Updated:** December 30, 2026
 
-Rentmo is intended for users who are **18 years of age or older**. Eligible users may delete their account and associated data at any time.
+This policy applies to the Rentmo app (com.informaldevs.rentmo), operated by **InformalDevs**. Account holders may delete their account and associated data at any time.
+
+> **Deleting your account does not cancel your subscription.** Cancel it in Google Play or the Apple App Store to stop future charges.
 
 ---
 
 ## How to Delete Your Account
 
-You may delete your account using either of the following methods.
+**In the app (recommended):** Open Rentmo, log in, go to **Settings**, select **Delete Account**, and confirm.
 
-### Option 1: Delete Account Inside the App (Recommended)
+**By email:** If you cannot use the app, email **support@rentmo.cc** from your registered email address, or state your registered mobile number, and ask us to delete your account. We may verify your identity before acting. You do not need to reinstall the app.
 
-1. Open the **Rentmo mobile app**
-2. Log in to your account
-3. Go to **Settings**
-4. Select **Delete Account**
-5. Confirm the deletion
+## Before You Delete
 
-Once confirmed, your account deletion request will be processed.
+Export or copy any records you need, including those you must keep for tax or legal purposes. You may email us to request a copy of your data before deletion. Deletion cannot be undone.
 
----
+## What Is Deleted
 
-### Option 2: Request Deletion by Email
+We delete or irreversibly anonymize:
 
-If you are unable to access the app, you may request account deletion by email.
+- your profile and authentication account;
+- your personal information, including name, email, mobile number, and photo;
+- properties, units, rooms, beds, tenant records, contracts, and maintenance records you created;
+- payment and utility records; and
+- app settings and preferences.
 
-Send an email to:
+## What May Be Retained
 
-**support@rentmo.cc**
-
-Include:
-- Your registered email address or mobile number
-- A clear request to delete your Rentmo account
-
-We may request additional verification to ensure the request is authorized.
-
----
-
-## What Data Is Deleted
-
-When your account is deleted, the following data is permanently removed:
-
-- Your user profile and authentication account
-- Personal information (name, email, mobile number)
-- Properties, rooms, tenants, and rental records you created
-- Payments, utilities, and related records
-- App settings and preferences
-
----
-
-## Subscriptions
-
-- Active subscriptions must be canceled through the **Google Play Store** or **Apple App Store**
-- Deleting your Rentmo account does **not** automatically cancel subscriptions
-- Subscription billing, refunds, and renewals are managed by the respective app store
-
----
-
-## Data Retention
-
-Certain information may be retained **only if required by law**, such as:
-- Financial or transaction records
-- Records required to resolve disputes or prevent fraud
-
-Any retained data is securely stored and access-restricted.
-
----
+We retain only what is required by law or reasonably necessary to establish, exercise, or defend legal claims or to investigate fraud. This may include transaction records and deletion request records. Retained data is access-restricted and deleted when the reason for keeping it ends. Google and Apple keep their own purchase records under their policies.
 
 ## Processing Time
 
-- Account deletion requests are usually completed within **7 business days**
-- Backup systems may take up to **30 days** to fully purge deleted data
+We usually complete deletion within **seven (7) business days** after confirming the request. Backup copies are purged within **thirty (30) days** after that.
 
----
+## Tenants
 
-## Important Notes
+If a landlord recorded your information, ask the landlord to correct or delete it. You may also email us, and we will refer or assist with your request.
 
-- Account deletion is **permanent and irreversible**
-- Deleting the app alone does **not** delete your account
-- You may export your data before deletion if needed
+## Important
 
----
+Uninstalling the app does not delete your account.
 
 ## Contact
-
-For questions regarding account deletion or privacy:
 
 **support@rentmo.cc**

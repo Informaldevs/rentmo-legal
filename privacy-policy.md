@@ -1,109 +1,83 @@
 # Rentmo – Privacy Policy
 
-**Version:** 2025-03  
-**Last Updated:** January 2025
+**Version:** 2026-12
+**Last Updated:** December 30, 2026
+**Effective Date:** January 01, 2027
 
-Rentmo respects your privacy. This Privacy Policy explains how we collect, use, store, and protect personal information in compliance with the Philippine Data Privacy Act of 2012 (RA 10173) and app store requirements.
-
----
-
-## 1. Intended Users and Age Requirement
-
-Rentmo is intended **only for users who are at least eighteen (18) years old**.
-
-We do not knowingly collect, use, or process personal data from individuals under 18. If we become aware that personal data of a minor has been collected, we will delete it promptly.
+This Privacy Policy explains how **InformalDevs** (“Rentmo,” “we,” “us”) processes personal data, in accordance with the Data Privacy Act of 2012 (Republic Act No. 10173), its Implementing Rules and Regulations, and issuances of the National Privacy Commission (NPC).
 
 ---
 
-## 2. Information We Collect
+## 1. Our Role
 
-### Account Information
-- Name
-- Email address
-- Mobile number
-- Encrypted authentication credentials
-- Profile details and preferences
+- **Account holders:** Rentmo is the personal information controller of your account, subscription, support, and usage data.
+- **Tenants and other persons recorded by users:** The landlord or property manager who enters the data is the personal information controller. Rentmo processes it on their behalf. If you are a tenant, please contact your landlord first; you may also contact us and we will refer or assist with your request.
 
-### Usage Information
-- Device and app interaction data
-- Log files and analytics
+## 2. Age Requirement
 
-### Property and Tenant Data
-- Property, room, and bedspace details
-- Tenant names and contact information
-- Rental amounts, payments, and utilities
+Only persons aged eighteen (18) or older may hold a Rentmo account. We do not knowingly allow minors to register, and will delete a minor’s account if we learn of it. A landlord may record a tenant under 18 only with a lawful basis, including parental or guardian consent where required.
 
----
+## 3. Information We Collect
 
-## 3. How We Use Information
+- **Account information:** name, email address, mobile number, authentication data, profile photo, and preferences.
+- **Property and tenancy data:** property, unit, room, and bed details; tenant names and contact information; contracts, rent, deposits, payment records, utilities, maintenance records, and notes.
+- **Subscription information:** plan, purchase and renewal status, and store transaction identifiers. We do not receive or store payment card details.
+- **Usage and technical information:** device and app information, IP address, logs, and analytics.
+- **Communications:** messages you send to support.
 
-Personal data is used to:
-- Provide and operate Rentmo features
-- Authenticate users
-- Manage properties, tenants, and payments
-- Send service-related notifications
-- Improve app security and performance
+We collect this from you, from landlords who record tenant data, from your device, and from app stores.
 
-We do not sell personal data.
+## 4. Why We Process It and Our Legal Basis
 
----
+| Purpose | Legal basis |
+|---|---|
+| Creating and authenticating accounts; providing features | Performance of our contract with you |
+| Managing subscriptions and support | Performance of contract |
+| Service and security notifications | Contract; legitimate interests |
+| Security, fraud prevention, troubleshooting, improvement | Legitimate interests |
+| Tax, accounting, and lawful requests | Legal obligation |
+| Optional processing, such as marketing | Your consent, which you may withdraw |
 
-## 4. Legal Basis for Processing
+Data required to create and secure an account is necessary to use the Service. We do not sell personal data, and we do not make decisions with legal or similarly significant effects based solely on automated processing.
 
-Processing is based on:
-- User consent
-- Contractual necessity
-- Legitimate interests such as security and fraud prevention
+## 5. Who Receives Data
 
----
+We share data only as needed with:
 
-## 5. Data Sharing
+- cloud database, storage, and authentication providers (including Supabase);
+- SMS, email, and notification providers;
+- analytics providers;
+- Google Play and Apple App Store, for subscriptions;
+- professional advisers bound by confidentiality;
+- government authorities or courts when required by law; and
+- a successor in a merger or sale, subject to this Policy and applicable law.
 
-Data may be shared with:
-- Cloud hosting providers
-- Authentication, SMS, and email services
-- Analytics tools
-- Payment processors for subscriptions
-- Authorities when required by law
+Service providers must protect the data and use it only for authorized purposes. App stores also process data under their own privacy policies.
 
----
+## 6. International Transfers
 
-## 6. Subscriptions and Payments
+Our providers may store or process data outside the Philippines. We remain accountable for it and use contractual or other reasonable safeguards to give it comparable protection.
 
-- Payments are processed by Google Play or Apple App Store
-- Rentmo does not store payment card details
-- Subscription management and refunds are handled by the app store provider
+## 7. Retention and Deletion
 
----
+We keep personal data while your account is active and as needed for the purposes above. After account deletion, we delete or irreversibly anonymize it as described in the Account Deletion Policy, except data we must keep to comply with law or to establish or defend legal claims. Backup copies are purged within thirty (30) days.
 
-## 7. Data Retention and Account Deletion
+## 8. Security
 
-Users may delete their account at any time. Upon deletion:
-- Personal data and user-created records are permanently removed
-- Some data may be retained only if required by law
-
----
-
-## 8. Data Security
-
-We implement reasonable technical and organizational safeguards. No system can guarantee absolute security.
-
----
+We use reasonable organizational, physical, and technical safeguards, including access controls. No system is completely secure. If a personal data breach meets the legal criteria for notification, we will notify the NPC and affected data subjects within seventy-two (72) hours as required. Where we act as processor, we will promptly notify the landlord concerned.
 
 ## 9. Your Rights
 
-You have the right to access, correct, export, or delete your personal data and to file complaints with the National Privacy Commission.
+Subject to the conditions in law, you have the right to be informed, to access, object, correct, erase or block your data, to data portability, to withdraw consent, to claim damages, and to file a complaint with the NPC (privacy.gov.ph). Your lawful heirs may exercise your rights where the law allows.
 
----
+To exercise a right, email support@rentmo.cc. We may verify your identity and will respond within the period required by law.
 
 ## 10. Changes
 
-We may update this policy from time to time. Continued use indicates acceptance of the updated policy.
-
----
+We may update this Policy. We will notify you of material changes in the app or by email before they take effect. Where the law requires consent for a new use of your data, we will ask for it; continued use alone is not treated as that consent.
 
 ## 11. Contact
 
-For privacy concerns:
-
+**Data Protection Officer:** support@rentmo.cc
+**InformalDevs**, 
 **support@rentmo.cc**
